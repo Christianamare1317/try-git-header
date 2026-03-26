@@ -1,0 +1,8 @@
+h1 {color: blue;
+    text-size-adjust: inherit;
+    font-family: 'Courier New', Courier, monospace;
+}
+h2 {
+    color: yellow;
+    font-size: 40px;
+}
